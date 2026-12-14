@@ -1,0 +1,2 @@
+# Linguagem principal do repositório: Go.
+*.go linguist-detectable=true linguist-language=Go
