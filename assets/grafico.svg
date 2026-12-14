@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img">
+<rect width="820" height="460" fill="#2b2118"/>
+<rect x="0" y="356" width="820" height="20" fill="#5a4028"/>
+<rect x="0" y="378" width="820" height="20" fill="#63482e"/>
+<rect x="0" y="400" width="820" height="20" fill="#543b25"/>
+<rect x="0" y="422" width="820" height="20" fill="#5f452c"/>
+<rect x="0" y="444" width="820" height="20" fill="#503722"/>
+<text x="48" y="58" font-family="Georgia, serif" font-size="30" fill="#f3e5cf">ARA 417 — Molde</text>
+<text x="48" y="86" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#d8b98a">A peça só sai se couber no molde.</text>
+<text x="48" y="118" font-family="monospace" font-size="14" fill="#cdb894">exemplo embutido: 4 peças · 2 aprovadas · 2 reprovadas · 7 violações</text>
+<rect x="90" y="316" width="84" height="14" rx="6" fill="#7fae6e"/>
+<circle cx="132" cy="338" r="10" fill="#2b2118" opacity="0.35"/>
+<text x="132" y="306" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e5cf">0</text>
+<text x="132" y="352" text-anchor="middle" font-family="monospace" font-size="12" fill="#cdb894">peça 1</text>
+<text x="132" y="370" text-anchor="middle" font-family="monospace" font-size="11" fill="#7fae6e">APROVADO</text>
+<rect x="240" y="180" width="84" height="150" rx="6" fill="#e07a2f"/>
+<circle cx="282" cy="202" r="10" fill="#2b2118" opacity="0.35"/>
+<text x="282" y="170" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e5cf">5</text>
+<text x="282" y="352" text-anchor="middle" font-family="monospace" font-size="12" fill="#cdb894">peça 2</text>
+<text x="282" y="370" text-anchor="middle" font-family="monospace" font-size="11" fill="#e07a2f">REPROVADO</text>
+<rect x="390" y="262" width="84" height="68" rx="6" fill="#e07a2f"/>
+<circle cx="432" cy="284" r="10" fill="#2b2118" opacity="0.35"/>
+<text x="432" y="252" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e5cf">2</text>
+<text x="432" y="352" text-anchor="middle" font-family="monospace" font-size="12" fill="#cdb894">peça 3</text>
+<text x="432" y="370" text-anchor="middle" font-family="monospace" font-size="11" fill="#e07a2f">REPROVADO</text>
+<rect x="540" y="316" width="84" height="14" rx="6" fill="#7fae6e"/>
+<circle cx="582" cy="338" r="10" fill="#2b2118" opacity="0.35"/>
+<text x="582" y="306" text-anchor="middle" font-family="monospace" font-size="15" fill="#f3e5cf">0</text>
+<text x="582" y="352" text-anchor="middle" font-family="monospace" font-size="12" fill="#cdb894">peça 4</text>
+<text x="582" y="370" text-anchor="middle" font-family="monospace" font-size="11" fill="#7fae6e">APROVADO</text>
+<text x="90" y="382" font-family="monospace" font-size="13" fill="#f3e5cf">cobertura de campos: 11 de 12 (91,7%)</text>
+<rect x="90" y="392" width="640" height="16" rx="3" fill="#171008"/>
+<rect x="90" y="392" width="586" height="16" rx="3" fill="#c9a227"/>
+<line x1="90" y1="408" x2="90" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="154" y1="408" x2="154" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="218" y1="408" x2="218" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="282" y1="408" x2="282" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="346" y1="408" x2="346" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="410" y1="408" x2="410" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="474" y1="408" x2="474" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="538" y1="408" x2="538" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="602" y1="408" x2="602" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="666" y1="408" x2="666" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+<line x1="730" y1="408" x2="730" y2="416" stroke="#f3e5cf" stroke-width="1" opacity="0.6"/>
+</svg>

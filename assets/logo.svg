@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="ARA 417 Molde">
+  <rect width="160" height="160" rx="18" fill="#2b2118"/>
+  <!-- metade de madeira do molde -->
+  <rect x="14" y="42" width="52" height="76" rx="6" fill="#7a5636" stroke="#3d2a17" stroke-width="4"/>
+  <path d="M66 58 a38 38 0 0 0 0 44 Z" fill="#2b1d0f"/>
+  <!-- metade de metal do molde -->
+  <rect x="94" y="42" width="52" height="76" rx="6" fill="#565d66" stroke="#26292e" stroke-width="4"/>
+  <path d="M94 58 a38 38 0 0 1 0 44 Z" fill="#1c1f24"/>
+  <!-- flange recém-fundido saindo do molde -->
+  <circle cx="80" cy="80" r="34" fill="#e07a2f" stroke="#8a4416" stroke-width="4"/>
+  <circle cx="80" cy="80" r="24" fill="#eda04f"/>
+  <circle cx="80" cy="80" r="10" fill="#2b2118"/>
+  <circle cx="80" cy="59" r="4.5" fill="#7c3d12"/>
+  <circle cx="80" cy="101" r="4.5" fill="#7c3d12"/>
+  <circle cx="59" cy="80" r="4.5" fill="#7c3d12"/>
+  <circle cx="101" cy="80" r="4.5" fill="#7c3d12"/>
+  <!-- faíscas -->
+  <circle cx="66" cy="30" r="3" fill="#ffb84d"/>
+  <circle cx="86" cy="22" r="2.4" fill="#ffd27a"/>
+  <circle cx="100" cy="34" r="2" fill="#ff9a2e"/>
+  <text x="80" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#f3e5cf">417</text>
+</svg>
