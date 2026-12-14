@@ -1,0 +1,9 @@
+#!/bin/sh
+# ARA 417 Molde — lançador local. Compila e roda a partir do código-fonte
+# (Go, só biblioteca padrão); nada é baixado e nada sai da máquina.
+set -eu
+cd "$(dirname "$0")/.."
+if [ -x build/ara417 ]; then
+  exec build/ara417 "$@"
+fi
+exec go run . "$@"
